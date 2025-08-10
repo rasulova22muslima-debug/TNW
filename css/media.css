@@ -1,0 +1,61 @@
+@media screen and (max-width:1410px){
+    .flex {
+        flex-wrap: wrap;
+        gap: 20px;
+        display: flex;
+        justify-content: space-around;
+    }
+}
+
+@media screen and (max-width:1370px) {
+    .about1 {
+        height: 100%;
+    }
+    .about__right-desc2 {
+        word-break: break-all;
+        text-align: start;
+        font-size: 14px;
+    }
+    .about__right-name2 {
+        font-size: 17px;
+    }
+    .about__wrap {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width:880px){
+    .header__nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .footer__nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+}
+@media screen and (max-width:686px) {
+    .header__nav-list {
+        flex-wrap: wrap;
+        display: flex;
+        justify-content: space-evenly;
+        gap: 10px;
+    }
+    .footer__nav-list {
+       flex-wrap: wrap;
+        display: flex;
+        justify-content: space-evenly;
+        gap: 10px;
+    }
+}
+@media screen and (max-width:430px) {
+    .header__nav-list {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .footer__nav-list {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
